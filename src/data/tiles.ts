@@ -1,0 +1,26 @@
+import type { TileDef, TileId } from '../core/types';
+export const TILES: Record<TileId, TileDef> = {
+  alpha:{name:'α-Glucose',ko:'알파-포도당',icon:'⬡',cls:'alpha',move:'down',desc:'α-glucose는 starch와 glycogen의 단량체다.'},
+  beta:{name:'β-Glucose',ko:'베타-포도당',icon:'⬢',cls:'beta',move:'down',desc:'β-glucose는 cellulose를 만든다. 직선 3칸 정렬이 직선 사슬을 표현한다.'},
+  amino:{name:'Amino Acid',ko:'아미노산',icon:'◈',cls:'amino',move:'dynamic',pI:7.0,desc:'pI 7.0. pH가 높으면 음전하로 부상하고, 낮으면 양전하로 침강한다. 탈아미노 반응으로 NH₃를 만든다.'},
+  water:{name:'H₂O',ko:'물',icon:'💧',cls:'water',move:'down',desc:'높은 비열로 온도 변동을 완화하고 가수분해·탄산 형성에 참여한다.'},
+  maltose:{name:'Maltose',ko:'맥아당',icon:'⬡⬡',cls:'maltose',move:'down',desc:'α-glucose 두 개로 된 이당류다.'},
+  amylose:{name:'Amylose',ko:'아밀로스',icon:'⬡⬡⬡',cls:'maltose',move:'down',desc:'α-glucose가 길게 연결된 저장 다당류 사슬이다.'},
+  glycogen:{name:'Glycogen',ko:'글리코젠',icon:'✿',cls:'maltose',move:'down',desc:'가지가 많은 동물 저장 다당류다.'},
+  dipeptide:{name:'Dipeptide',ko:'다이펩타이드',icon:'◈◈',cls:'dipeptide',move:'dynamic',pI:6.7,desc:'pI 6.7인 펩타이드다.'},
+  polypeptide:{name:'Polypeptide',ko:'폴리펩타이드',icon:'◈◈◈',cls:'dipeptide',move:'dynamic',pI:6.4,desc:'pI 6.4인 아미노산 사슬이다.'},
+  glycerol:{name:'Glycerol',ko:'글리세롤',icon:'◆',cls:'glycerol',move:'down',desc:'극성 글리세롤은 아래로 가라앉는다.'},
+  fatty:{name:'Fatty Acid',ko:'지방산',icon:'≋',cls:'fatty',move:'up',desc:'비극성 지방산은 위로 떠오른다.'},
+  mono:{name:'Monoglyceride',ko:'모노글리세라이드',icon:'◆≋',cls:'mono',move:'down',desc:'글리세롤에 지방산 하나가 붙은 중간 산물이다.'},
+  tg:{name:'Triglyceride',ko:'중성지방',icon:'✦',cls:'tg',move:'up',desc:'비극성 지질이라 위로 떠오른다.'},
+  phosphate:{name:'Phosphate',ko:'인산기',icon:'P',cls:'phosphate',move:'down',desc:'phospholipid의 친수성 머리를 만든다.'},
+  phospholipid:{name:'Phospholipid',ko:'인지질',icon:'◐',cls:'phospholipid',move:'fixed',desc:'양친매성 인지질은 극성 경계에 머문다.'},
+  oxygen:{name:'O₂',ko:'산소',icon:'O₂',cls:'oxygen',move:'up',desc:'유산소 호흡의 최종 전자 수용체다.'},
+  co2:{name:'CO₂',ko:'이산화탄소',icon:'CO₂',cls:'co2',move:'up',desc:'CO₂는 물과 탄산을 만들어 pH를 낮춘다. 최상단 배출 시 pH가 회복된다.'},
+  nh3:{name:'NH₃',ko:'암모니아',icon:'NH₃',cls:'buffer',move:'up',desc:'탈아미노 반응 산물이다. 염기성이라 pH를 올리고 최상단에서 배출된다.'},
+  buffer:{name:'Buffer',ko:'완충액',icon:'⚖',cls:'buffer',move:'down',desc:'pH를 7.3 쪽으로 되돌린다.'},
+  amylase:{name:'Amylase',ko:'아밀레이스',icon:'E',cls:'enzyme',move:'fixed',desc:'starch·amylose·maltose 가수분해를 촉매한다.'},
+  lipase:{name:'Lipase',ko:'리페이스',icon:'E',cls:'enzyme',move:'fixed',desc:'triglyceride 가수분해를 촉매한다.'},
+  protease:{name:'Protease',ko:'프로테이스',icon:'E',cls:'enzyme',move:'fixed',desc:'peptide bond 가수분해를 촉매한다.'},
+  mito:{name:'Mitochondrion',ko:'미토콘드리아',icon:'⬭',cls:'mito',move:'fixed',desc:'인접 호흡 점수 ×2, 온도 부담 절반.'}
+};
